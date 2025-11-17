@@ -3,5 +3,5 @@
     <File Path="Directory.Build.props" />
     <File Path="README.md" />
   </Folder>
-  <Project Path="ToggleEverything.MelonLoaderMod/ToggleEverything.MelonLoaderMod.csproj" />
+  <Project Path="ToggleEverything/ToggleEverything.csproj" />
 </Solution>
