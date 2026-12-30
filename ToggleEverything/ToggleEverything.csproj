@@ -13,6 +13,7 @@
 
 		<BepInExCore>$(BEPINEX_DIR)\BepInEx\core</BepInExCore>
 		<InteropDir>$(BEPINEX_DIR)\BepInEx\interop</InteropDir>
+		<PluginsDir Condition="'$(PluginsDir)' == ''">$(BEPINEX_DIR)\BepInEx\plugins</PluginsDir>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -51,6 +52,15 @@
 		<Reference Include="UnityEngine.CoreModule">
 			<HintPath>$(InteropDir)\UnityEngine.CoreModule.dll</HintPath>
 		</Reference>
+		<Reference Include="UnityEngine.UI">
+			<HintPath>$(InteropDir)\UnityEngine.UI.dll</HintPath>
+		</Reference>
+		<Reference Include="UnityEngine.TextRenderingModule">
+			<HintPath>$(InteropDir)\UnityEngine.TextRenderingModule.dll</HintPath>
+		</Reference>
+		<Reference Include="Unity.TextMeshPro">
+			<HintPath>$(InteropDir)\Unity.TextMeshPro.dll</HintPath>
+		</Reference>
 	</ItemGroup>
 
 	<PropertyGroup>
@@ -59,9 +69,10 @@
 
 	<ItemGroup>
 		<Compile Include="Core.cs" />
+		<Compile Include="UnlocksButtons.cs" />
 	</ItemGroup>
 
 	<Target Name="PostBuild" AfterTargets="PostBuildEvent">
-		<Exec Command="COPY &quot;$(TargetPath)&quot; &quot;$(BEPINEX_DIR)\BepInEx\plugins&quot;" />
+		<Exec Command="COPY &quot;$(TargetPath)&quot; &quot;$(PluginsDir)&quot;" />
 	</Target>
 </Project>

@@ -10,7 +10,7 @@ public class Core : BasePlugin
 {
     public const string PluginGuid = "com.Intacote.ToggleEverythingForBepInEx";
     public const string PluginName = "ToggleEverythingForBepInEx";
-    public const string PluginVersion = "1.0.0";
+    public const string PluginVersion = "1.0.1";
     private const string _mainMenuSceneName = "MainMenu";
     private bool _isInitialized = false;
 
